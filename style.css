@@ -277,3 +277,13 @@ article h4{font:600 15px/1.35 system-ui,sans-serif;margin:1.1em 0 .3em;color:var
 .menu .sub details.grp>summary .mi svg{width:15px;height:15px}
 .mi-amb{background:linear-gradient(135deg,#10b981,#0891b2)}
 .mi-comp{background:linear-gradient(135deg,#f43f5e,#f97316)}
+
+/* Cada sección en su propio cuadro (como el sitio de referencia) */
+.doc{display:flex;flex-direction:column;gap:22px}
+.doc>article.blk{scroll-margin-top:20px;transition:border-color .3s,box-shadow .3s}
+.doc>article.blk>h2:first-child,.doc>article.blk>h1+h2,.doc>article.blk>h3:first-child{margin-top:0}
+/* Cuadro al que lleva el menú: resaltado */
+.doc>article.blk.hit{border-color:var(--acc);box-shadow:0 0 0 2px color-mix(in srgb,var(--acc) 35%,transparent),var(--shadow)}
+.doc>article.blk.hit h2,.doc>article.blk.hit h3{color:var(--acc)}
+/* Enlace del menú de la sección actual: en negrilla */
+.menu .sub a.on{font-weight:700;color:var(--acc);background:var(--side-on);box-shadow:inset 3px 0 0 var(--acc)}

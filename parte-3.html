@@ -11,7 +11,7 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script>(function(){var t;try{t=localStorage.getItem('drontec-theme')}catch(e){}if(!t){t='dark'}document.documentElement.setAttribute('data-theme',t)})()</script>
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <div class="scrim" data-close-menu></div>
@@ -69,22 +69,32 @@
 <div class="pv-btns"><a class="btn pri" id="pvGo" href="#">Abrir sección</a><button class="btn" type="button" data-close-card>Cerrar</button></div>
 </div>
 <div class="wrap">
-<div class="page"><div class="pagehead"><img src="img/icono-drontec.png" alt=""><div><small>Drontec · Servicio técnico de drones</small><b>Orientado a Objetos</b></div></div><article><h1>Orientado a Objetos</h1>
+<div class="page"><div class="pagehead"><img src="img/icono-drontec.png" alt=""><div><small>Drontec · Servicio técnico de drones</small><b>Orientado a Objetos</b></div></div><div class="doc">
+<article class="blk">
+<h1>Orientado a Objetos</h1>
 <p>En esta parte se modela el sistema de servicio técnico de Drontec con el enfoque orientado a objetos, usando UML. Se presentan, en este orden, el diagrama de clases, el diagrama de casos de uso de sistema, el diagrama de casos de uso de negocio y un caso de uso de tipo texto expandido. Todos parten del trabajo de la parte anterior: los acontecimientos del modelo ambiental dan origen a los casos de uso, y las entidades del DER dan origen a las clases.</p>
+</article>
+<article class="blk">
 <h2 id="diagrama-de-clases">Diagrama de clases</h2>
 <p class="lead">El diagrama de clases se obtiene de las entidades del DER: cada entidad pasa a ser una clase con sus atributos y con los métodos que le corresponden según los casos de uso.</p>
 <figure><a href="img/clases_1_personas_ordenes.png"><img alt="Diagrama de clases: personas, equipos y órdenes de servicio" src="img/clases_1_personas_ordenes.png"/></a><figcaption>Figura 1. Diagrama de clases: personas, equipos y órdenes de servicio</figcaption></figure>
 <figure><a href="img/clases_2_cotizaciones_inventario.png"><img alt="Diagrama de clases: cotizaciones e inventario" src="img/clases_2_cotizaciones_inventario.png"/></a><figcaption>Figura 2. Diagrama de clases: cotizaciones e inventario</figcaption></figure>
 <details class="more"><summary><span class="o">Ver más</span><span class="c">Ocultar</span></summary><div class="more-body"><p>Los atributos llevan visibilidad privada («-») y los métodos visibilidad pública («+»). CLIENTE y USUARIO comparten el nombre, el teléfono y el correo, por lo que heredan de la clase abstracta PERSONA (el triángulo vacío indica herencia, y el nombre en cursiva, que la clase es abstracta). El rombo negro indica composición: el historial no existe sin su orden y el detalle no existe sin su cotización. Junto a cada extremo de una línea se escribe la cardinalidad: “1” es exactamente uno, “0..*” ninguno o varios, “1..*” uno o varios y “0..1” ninguno o uno. Como el diagrama completo es muy grande, se divide en dos; la clase ORDEN_SERVICIO aparece en ambos como punto de unión.</p></div></details>
+</article>
+<article class="blk">
 <h2 id="diagrama-de-casos-de-uso-de-sistema">Diagrama de casos de uso de sistema</h2>
 <p class="lead">El diagrama de casos de uso de sistema muestra qué funciones ofrece el sistema web a cada actor.</p>
 <figure><a href="img/cu_sistema_1_ordenes.png"><img alt="Casos de uso de sistema: órdenes de servicio, cotizaciones y pagos" src="img/cu_sistema_1_ordenes.png"/></a><figcaption>Figura 3. Casos de uso de sistema: órdenes de servicio, cotizaciones y pagos</figcaption></figure>
 <figure><a href="img/cu_sistema_2_inventario.png"><img alt="Casos de uso de sistema: inventario, reportes y usuarios" src="img/cu_sistema_2_inventario.png"/></a><figcaption>Figura 4. Casos de uso de sistema: inventario, reportes y usuarios</figcaption></figure>
 <details class="more"><summary><span class="o">Ver más</span><span class="c">Ocultar</span></summary><div class="more-body"><p>Para que se lea con claridad se divide en dos diagramas: el primero reúne las funciones de las órdenes de servicio, las cotizaciones y los pagos, y el segundo las del inventario de repuestos, los reportes y los usuarios. El rectángulo representa el límite del sistema; los actores quedan fuera de él. El proveedor no aparece porque no usa el sistema: sus entregas las registra el encargado de inventario.</p></div></details>
+</article>
+<article class="blk">
 <h2 id="diagrama-de-casos-de-uso-de-negocio">Diagrama de casos de uso de negocio</h2>
 <p class="lead">El diagrama de casos de uso de negocio muestra qué hace Drontec como empresa para atender un equipo, sin hablar todavía del sistema informático.</p>
 <figure><a href="img/cu_negocio.png"><img alt="Diagrama de casos de uso de negocio de Drontec" src="img/cu_negocio.png"/></a><figcaption>Figura 5. Diagrama de casos de uso de negocio de Drontec</figcaption></figure>
 <details class="more"><summary><span class="o">Ver más</span><span class="c">Ocultar</span></summary><div class="more-body"><p>Los actores de negocio son el cliente, el jefe de servicio técnico, el técnico, el encargado de inventario y el proveedor. Cada elipse con una marca diagonal es un proceso de negocio. La relación «include» indica que un proceso siempre incluye a otro (por ejemplo, cuando el cliente recoge su equipo reparado se cobra el servicio), y la relación «extend» indica que un proceso se agrega solo en algunos casos (por ejemplo, el recojo se programa solo cuando el equipo viene de otra ciudad).</p></div></details>
+</article>
+<article class="blk">
 <h2 id="caso-de-uso-de-tipo-texto-expandido">Caso de uso de tipo texto expandido</h2>
 <p class="lead">Como ejemplo se expande el caso de uso “Registrar recepción del equipo y generar la orden”, que corresponde al subproceso 1.4 del DFD y al acontecimiento 4 del modelo ambiental.</p>
 <details class="more"><summary><span class="o">Ver tablas completas</span><span class="c">Ocultar</span></summary><div class="more-body"><p>Se describe en el formato visto en clase: información general, resumen, secuencia normal de eventos (con la acción del actor a la izquierda y la respuesta del sistema a la derecha), cursos alternos y, al final, las funciones del sistema con su categoría (evidente u oculta).</p><div class="tw"><table>
@@ -225,9 +235,11 @@
 <td>OCULTA</td>
 </tr>
 </tbody>
-</table></div></div></details></article></div>
+</table></div></div></details>
+</article>
+</div></div>
 <footer class="foot">Proyecto de Análisis y Diseño de Sistemas, INF-241. Universidad Mayor de San Andrés, Carrera de Informática. La Paz, Bolivia, octubre de 2026.</footer>
 </div>
-<script src="assets/site.js?v=4"></script>
+<script src="assets/site.js?v=6"></script>
 </body>
 </html>

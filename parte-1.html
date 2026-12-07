@@ -11,7 +11,7 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script>(function(){var t;try{t=localStorage.getItem('drontec-theme')}catch(e){}if(!t){t='dark'}document.documentElement.setAttribute('data-theme',t)})()</script>
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <div class="scrim" data-close-menu></div>
@@ -69,13 +69,19 @@
 <div class="pv-btns"><a class="btn pri" id="pvGo" href="#">Abrir sección</a><button class="btn" type="button" data-close-card>Cerrar</button></div>
 </div>
 <div class="wrap">
-<div class="page"><div class="pagehead"><img src="img/icono-drontec.png" alt=""><div><small>Drontec · Servicio técnico de drones</small><b>Marco Teórico</b></div></div><article><h1>Marco Teórico</h1>
+<div class="page"><div class="pagehead"><img src="img/icono-drontec.png" alt=""><div><small>Drontec · Servicio técnico de drones</small><b>Marco Teórico</b></div></div><div class="doc">
+<article class="blk">
+<h1>Marco Teórico</h1>
 <h2 id="introduccion">Introducción</h2>
 <p>Muchas empresas pequeñas y medianas siguen gestionando sus procesos operativos con registros en papel y con la memoria del personal. Esto dificulta conocer con rapidez el estado de un trabajo, el historial de un cliente o la disponibilidad de los materiales. Este trabajo presenta el análisis y diseño de un sistema web para la gestión del servicio técnico de Drontec, una empresa de La Paz, Bolivia, dedicada a los drones.</p>
 <p>El trabajo se desarrolla aplicando el paradigma del análisis estructurado y el paradigma orientado a objetos con UML. Se organiza en tres partes: generalidades y marco teórico, análisis y diseño estructurado, y análisis y diseño orientado a objetos.</p>
+</article>
+<article class="blk">
 <h2 id="antecedentes">Antecedentes</h2>
 <p>Drontec Bolivia (Drones y Tecnología S.R.L.) es una empresa ubicada en La Paz que distribuye productos de la marca DJI. Sus actividades incluyen la venta de drones, accesorios y repuestos, el alquiler de equipos, el servicio técnico y trabajos de ingeniería como fotogrametría, topografía e inspecciones.</p>
 <p>En el servicio técnico, la recepción de los equipos se registra en formularios físicos con una copia para la empresa y el original para el cliente. Los repuestos se guardan en cajas dentro de un mueble, sin un inventario digital. El seguimiento de cada equipo se hace sobre todo por consultas telefónicas o por WhatsApp. La descripción de este proceso proviene de la experiencia directa de un integrante del equipo que trabajó en la empresa.</p>
+</article>
+<article class="blk">
 <h2 id="objetivos">Objetivos</h2>
 <ol>
 <li>Describir el proceso actual de recepción, diagnóstico, cotización, reparación y entrega de equipos en el servicio técnico de Drontec.</li>
@@ -84,16 +90,26 @@
 <li>Elaborar el modelo del sistema aplicando el análisis y diseño orientado a objetos con UML: casos de uso, diagrama de clases y diagramas de interacción.</li>
 <li>Diseñar el registro de clientes, equipos y órdenes de servicio, la asignación de técnicos, el inventario de repuestos con sus entradas y salidas, las cotizaciones con su aprobación, los pagos internos (efectivo o QR, con anticipos y saldos) y las consultas y reportes.</li>
 </ol>
+</article>
+<article class="blk">
 <h2 id="planteamiento-del-problema">Planteamiento del problema</h2>
 <p>En el servicio técnico de Drontec, el cliente lleva su equipo al taller, donde se registran sus datos y los accesorios que deja en un formulario físico con copia. El jefe de servicio técnico asigna el caso a un técnico, que diagnostica la falla. Si el servicio tiene un precio establecido, como la limpieza, se cobra directamente; si la reparación requiere repuestos o trabajos adicionales, se prepara una cotización en una hoja de cálculo que se envía al cliente para su aprobación. Luego el técnico busca los repuestos en cajas guardadas en un mueble, repara y prueba el equipo, y el cliente paga y recoge su equipo.</p>
 <p>Como la información está en papel y en la memoria del personal, se presentan las siguientes dificultades: demora para encontrar físicamente un repuesto y para saber si está disponible; retrasos cuando se descubre que un repuesto no está y debe conseguirse; un seguimiento poco directo del estado de cada equipo, que obliga a responder las consultas del cliente por teléfono o WhatsApp revisando el trabajo en el taller; y un historial de órdenes y pagos disperso en documentos físicos y archivos separados, difícil de consultar en un solo lugar.</p>
+</article>
+<article class="blk">
 <h2 id="arbol-de-problemas">Árbol de problemas</h2>
 <p>El árbol de problemas ordena las causas y los efectos del problema central descrito en el planteamiento. A la izquierda están las causas (en azul), en el centro el problema central (en naranja) y a la derecha los efectos que produce en el servicio técnico (en rojo), como se ve en la figura 1.</p>
 <figure><img alt="Árbol de problemas del servicio técnico de Drontec" src="img/arbol_de_problemas.png"/><figcaption>Figura 1. Árbol de problemas del servicio técnico de Drontec. Elaboración propia.</figcaption></figure>
+</article>
+<article class="blk">
 <h2 id="formulacion-del-problema">Formulación del problema</h2>
 <p>¿Cómo puede Drontec centralizar y organizar la gestión de su servicio técnico, desde la recepción del equipo hasta su entrega, para reducir la dispersión de la información, mejorar el seguimiento de cada equipo y controlar la disponibilidad de sus repuestos?</p>
+</article>
+<article class="blk">
 <h2 id="proposito-del-estudio">Propósito del estudio</h2>
 <p>Analizar y diseñar un sistema web para la gestión del servicio técnico de Drontec, desde la recepción del equipo hasta su reparación y entrega, que incluya el seguimiento de las órdenes de servicio, la asignación de técnicos, el control de repuestos y el registro interno de pagos.</p>
+</article>
+<article class="blk">
 <h2 id="metodologia">Metodología</h2>
 <h3 id="tipo-de-estudio">Tipo de estudio</h3>
 <p>Se realiza un estudio descriptivo y aplicado. Es descriptivo porque se documenta cómo funciona hoy el servicio técnico de Drontec, y es aplicado porque con esa información se propone el análisis y diseño de un sistema para resolver los problemas identificados.</p>
@@ -106,9 +122,10 @@
 </ul>
 <h3 id="metodologia-de-desarrollo">Metodología de desarrollo</h3>
 <p>El trabajo se desarrolla de forma iterativa e incremental: cada parte se publica en el sitio del proyecto conforme se completa y se corrige con las observaciones recibidas. El análisis sigue los dos paradigmas indicados por la materia: el estructurado (modelo ambiental, modelo de comportamiento y modelo de datos) y el orientado a objetos con UML.</p>
-</article></div>
+</article>
+</div></div>
 <footer class="foot">Proyecto de Análisis y Diseño de Sistemas, INF-241. Universidad Mayor de San Andrés, Carrera de Informática. La Paz, Bolivia, octubre de 2026.</footer>
 </div>
-<script src="assets/site.js?v=4"></script>
+<script src="assets/site.js?v=6"></script>
 </body>
 </html>

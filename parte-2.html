@@ -11,7 +11,7 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script>(function(){var t;try{t=localStorage.getItem('drontec-theme')}catch(e){}if(!t){t='dark'}document.documentElement.setAttribute('data-theme',t)})()</script>
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <div class="scrim" data-close-menu></div>
@@ -69,19 +69,27 @@
 <div class="pv-btns"><a class="btn pri" id="pvGo" href="#">Abrir sección</a><button class="btn" type="button" data-close-card>Cerrar</button></div>
 </div>
 <div class="wrap">
-<div class="page"><div class="pagehead"><img src="img/icono-drontec.png" alt=""><div><small>Drontec · Servicio técnico de drones</small><b>Análisis Estructurado</b></div></div><article><h1>Análisis Estructurado</h1>
+<div class="page"><div class="pagehead"><img src="img/icono-drontec.png" alt=""><div><small>Drontec · Servicio técnico de drones</small><b>Análisis Estructurado</b></div></div><div class="doc">
+<article class="blk">
+<h1>Análisis Estructurado</h1>
 <h2 id="problematica">Problemática</h2>
 <p>En el servicio técnico de Drontec la información de cada equipo está en formularios físicos, hojas de cálculo y la memoria del personal. Esto provoca demoras para encontrar un repuesto y saber si está disponible, retrasos cuando un repuesto falta, un seguimiento poco directo del estado de cada equipo, que obliga a responder por teléfono o WhatsApp revisando el trabajo en el taller, y un historial de órdenes y pagos disperso y difícil de consultar.</p>
+</article>
+<article class="blk">
 <h2 id="modelos-utilizados">Modelos utilizados</h2>
 <p>Para resolver el problema se aplica el paradigma del análisis estructurado al sistema web para la gestión del servicio técnico de Drontec, con dos modelos:</p>
 <ul>
 <li><strong>Modelo ambiental:</strong> define la frontera del sistema y su relación con el entorno mediante la declaración de propósito, el diagrama de contexto y la lista de acontecimientos.</li>
 <li><strong>Modelo de comportamiento:</strong> describe lo que ocurre dentro del sistema mediante el diagrama general del sistema (DFD de nivel 0), los niveles de DFD, el diccionario de datos y el diagrama entidad-relación.</li>
 </ul>
+</article>
+<article class="blk">
 <h2 id="modelo-ambiental">Modelo ambiental</h2>
 <h3 id="declaracion-de-proposito">Declaración de propósito</h3>
 <p>El sistema registra y da seguimiento a cada equipo que ingresa al servicio técnico de Drontec, desde la solicitud de cotización y el recojo hasta su entrega. Controla la asignación de técnicos, las cotizaciones, los repuestos y los pagos, para que cualquier persona del taller conozca el estado de cada trabajo.</p>
 <p>No incluye ventas, alquiler de equipos, servicios de ingeniería, facturación con el SIN ni integración con WhatsApp.</p>
+</article>
+<article class="blk">
 <h3 id="diagrama-de-contexto">Diagrama de contexto</h3>
 <p class="lead">El diagrama de contexto representa todo el sistema como un único proceso y muestra con qué entidades externas se comunica y qué datos intercambia con cada una.</p>
 <figure><a href="img/diagrama_contexto.png"><img alt="Diagrama de contexto del sistema de servicio técnico de Drontec" src="img/diagrama_contexto.png"/></a><figcaption>Figura 1. Diagrama de contexto del sistema web para la gestión de servicio técnico de Drontec</figcaption></figure>
@@ -155,6 +163,8 @@
 </tr>
 </tbody>
 </table></div></div></details>
+</article>
+<article class="blk">
 <h3 id="lista-de-acontecimientos">Lista de acontecimientos</h3>
 <p class="lead">Un acontecimiento es algo que ocurre fuera del sistema y al que este debe responder. Se incluye además un acontecimiento temporal (el 12), que el propio sistema detecta con el paso del tiempo o al alcanzar una condición.</p>
 <details class="more"><summary><span class="o">Ver tabla completa</span><span class="c">Ocultar</span></summary><div class="more-body"><p>Los acontecimientos van ordenados según el recorrido del equipo.</p><p class="cap">Tabla 2. Lista de acontecimientos</p><div class="tw"><table>
@@ -324,6 +334,8 @@
 </tr>
 </tbody>
 </table></div></div></details>
+</article>
+<article class="blk">
 <h2 id="modelo-de-comportamiento">Modelo de comportamiento</h2>
 <h3 id="diagrama-general-del-sistema">Diagrama general del sistema (DFD de nivel 0)</h3>
 <p class="lead">El diagrama de nivel 0 descompone el proceso único del diagrama de contexto en los siete procesos principales del sistema, y muestra los almacenes de datos que utilizan.</p>
@@ -424,6 +436,8 @@
 </tr>
 </tbody>
 </table></div></div></details>
+</article>
+<article class="blk">
 <h3 id="niveles-de-dfd">Niveles de DFD</h3>
 <h4 id="diagrama-de-flujo-de-datos-de-nivel-1-proceso-1-0">Diagrama de flujo de datos de nivel 1: proceso 1.0</h4>
 <p class="lead">El proceso 1.0 “Recepción y cotización preliminar” se descompone en cinco subprocesos que siguen el orden en que se atiende al cliente.</p>
@@ -493,6 +507,8 @@
 </tr>
 </tbody>
 </table></div></div></details>
+</article>
+<article class="blk">
 <h3 id="diccionario-de-datos">Diccionario de datos</h3>
 <p class="lead">El diccionario de datos describe cada entidad del diagrama entidad-relación (Figura 5): sus atributos, el tipo de dato de cada uno y qué representa. Siguiendo el formato visto en clase, se indica la llave primaria con (PK) y la llave foránea con (FK).</p>
 <details class="more"><summary><span class="o">Ver tabla completa</span><span class="c">Ocultar</span></summary><div class="more-body"><p>Los montos están en bolivianos.</p><p class="cap">Tabla 7. Diccionario de datos (PK: llave primaria; FK: llave foránea)</p><div class="tw"><table>
@@ -1023,6 +1039,8 @@
 </tr>
 </tbody>
 </table></div></div></details>
+</article>
+<article class="blk">
 <h3 id="diagrama-entidad-relacion">Diagrama entidad-relación</h3>
 <p class="lead">El diagrama entidad-relación (DER) representa los datos que guardan los almacenes del DFD (D1 a D8).</p>
 <figure><a href="img/der.png"><img alt="Diagrama entidad-relación del sistema de servicio técnico de Drontec" src="img/der.png"/></a><figcaption>Figura 5. Diagrama entidad-relación del sistema web de servicio técnico de Drontec</figcaption></figure>
@@ -1187,9 +1205,10 @@
 </tr>
 </tbody>
 </table></div></div></details>
-</article></div>
+</article>
+</div></div>
 <footer class="foot">Proyecto de Análisis y Diseño de Sistemas, INF-241. Universidad Mayor de San Andrés, Carrera de Informática. La Paz, Bolivia, octubre de 2026.</footer>
 </div>
-<script src="assets/site.js?v=4"></script>
+<script src="assets/site.js?v=6"></script>
 </body>
 </html>
