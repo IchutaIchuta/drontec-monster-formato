@@ -263,3 +263,6 @@ background:linear-gradient(90deg,transparent,var(--acc2),transparent);filter:dro
 .card .mini{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);text-align:center}
 .card .mini b{display:block;font:700 14px/1.2 system-ui,sans-serif;color:var(--ink)}
 .card .mini span{display:block;margin-top:3px;font:11px/1.2 system-ui,sans-serif;color:var(--mut)}
+
+/* Subniveles dentro de "Niveles de DFD" */
+article h4{font:600 15px/1.35 system-ui,sans-serif;margin:1.1em 0 .3em;color:var(--acc);scroll-margin-top:76px}
