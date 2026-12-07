@@ -1,0 +1,1248 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Análisis Estructurado | Drontec, servicio técnico de drones</title>
+<meta name="description" content="Análisis Estructurado. Proyecto de Análisis y Diseño de Sistemas INF-241 para el servicio técnico de drones de Drontec.">
+<meta property="og:title" content="Análisis Estructurado | Drontec, servicio técnico de drones">
+<meta property="og:description" content="Análisis Estructurado. Proyecto de Análisis y Diseño de Sistemas INF-241 para el servicio técnico de drones de Drontec.">
+<meta property="og:image" content="img/hero-dron.jpg">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>(function(){var t;try{t=localStorage.getItem('drontec-theme')}catch(e){}if(!t){t='dark'}document.documentElement.setAttribute('data-theme',t)})()</script>
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+<div class="scrim" data-close-menu></div>
+<header class="top">
+<button class="ibtn" type="button" data-open-menu aria-label="Abrir menú"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+<a class="ttl" href="index.html"><img src="img/logo-drontec.png" alt="Drontec"></a>
+<span class="sp"></span>
+<button class="ibtn" type="button" data-toggle-theme aria-label="Cambiar entre modo claro y oscuro"><span class="sun"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span><span class="moon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></span></button>
+</header>
+<aside class="side" aria-label="Menú principal">
+<a class="brand" href="index.html"><img src="img/logo-drontec.png" alt="Drontec"><b>Servicio técnico de drones</b><small>Sistema web de gestión · INF-241</small></a>
+<nav class="menu" aria-label="Secciones del sitio">
+<a href="index.html"><span class="ico c-home"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><span>Inicio</span></a>
+<details><summary data-title="Marco Teórico" data-sub="Fundamentos del proyecto" data-desc="Introducción, antecedentes, planteamiento y formulación del problema, propósito del estudio, método, justificación, alcances y planificación del sistema web de servicio técnico de Drontec." data-chips="10 secciones|2 figuras" data-href="parte-1.html" data-ico="c-marco"><span class="ico c-marco"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z"/><path d="M4 17a3 3 0 0 1 3-3h12"/></svg></span><span>Marco Teórico</span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary><div class="sub">
+<a href="parte-1.html#introduccion">Introducción</a>
+<a href="parte-1.html#antecedentes">Antecedentes</a>
+<a href="parte-1.html#planteamiento-del-problema">Planteamiento del problema</a>
+<a href="parte-1.html#arbol-de-problemas">Árbol de problemas</a>
+<a href="parte-1.html#formulacion-del-problema">Formulación del problema</a>
+<a href="parte-1.html#proposito-del-estudio">Propósito del estudio</a>
+<a href="parte-1.html#metodo-medios-e-instrumentos-de-investigacion">Método e instrumentos</a>
+<a href="parte-1.html#justificacion">Justificación</a>
+<a href="parte-1.html#alcances-y-delimitaciones">Alcances y delimitaciones</a>
+<a href="parte-1.html#planificacion-de-actividades">Planificación</a>
+</div></details>
+<details open class="cur"><summary data-title="Análisis Estructurado" data-sub="Modelos del sistema" data-desc="Modelo ambiental (contexto y lista de acontecimientos), diagramas de flujo de datos, diagrama entidad-relación, diccionario de datos y diagrama de transición de estados." data-chips="5 secciones|6 figuras" data-href="parte-2.html" data-ico="c-estr"><span class="ico c-estr"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><span>Análisis Estructurado</span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary><div class="sub">
+<a href="parte-2.html#modelo-ambiental">Modelo ambiental</a>
+<a class="l2" href="parte-2.html#declaracion-de-proposito">Declaración de propósito</a>
+<a class="l2" href="parte-2.html#diagrama-de-contexto">Diagrama de contexto</a>
+<a class="l2" href="parte-2.html#lista-de-acontecimientos">Lista de acontecimientos</a>
+<a class="l2" href="parte-2.html#supuestos-y-puntos-por-confirmar-con-drontec">Supuestos por confirmar</a>
+<a href="parte-2.html#modelo-de-comportamiento">Modelo de comportamiento</a>
+<a class="l2" href="parte-2.html#diagrama-de-flujo-de-datos-de-nivel-0">DFD nivel 0</a>
+<a class="l2" href="parte-2.html#diagrama-de-flujo-de-datos-de-nivel-1-proceso-1-0">DFD nivel 1 (proceso 1.0)</a>
+<a class="l2" href="parte-2.html#diagrama-de-flujo-de-datos-de-nivel-2-proceso-1-4">DFD nivel 2 (proceso 1.4)</a>
+<a href="parte-2.html#diagrama-entidad-relacion">Diagrama entidad-relación</a>
+<a href="parte-2.html#diccionario-de-datos">Diccionario de datos</a>
+<a href="parte-2.html#diagrama-de-transicion-de-estados">Diagrama de transición de estados</a>
+</div></details>
+<details><summary data-title="Orientado a Objetos" data-sub="Modelos con UML" data-desc="Diagrama de clases, casos de uso de sistema, casos de uso de negocio y un caso de uso de tipo texto expandido." data-chips="4 secciones|5 figuras" data-href="parte-3.html" data-ico="c-obj"><span class="ico c-obj"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12L4 7.5M12 12v9"/></svg></span><span>Orientado a Objetos</span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary><div class="sub">
+<a href="parte-3.html#diagrama-de-clases">Diagrama de clases</a>
+<a href="parte-3.html#diagrama-de-casos-de-uso-de-sistema">CU de sistema</a>
+<a href="parte-3.html#diagrama-de-casos-de-uso-de-negocio">CU de negocio</a>
+<a href="parte-3.html#caso-de-uso-de-tipo-texto-expandido">CU de tipo texto expandido</a>
+</div></details>
+<a href="video.html"><span class="ico c-video"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg></span><span>Video</span></a>
+<a href="contactos.html"><span class="ico c-cont"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-3.5 3.2-5.5 6.5-5.5s6 2 6.5 5.5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c1.9.6 3.2 2.3 3.5 5.2"/></svg></span><span>Contactos</span></a>
+</nav>
+<div class="side-foot">UMSA · Carrera de Informática</div>
+</aside>
+<button class="ibtn themebtn" type="button" data-toggle-theme aria-label="Cambiar entre modo claro y oscuro"><span class="sun"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span><span class="moon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></span></button>
+<div class="bg-fx" aria-hidden="true"><span class="orb o1"></span><span class="orb o2"></span><i style="left:8%;top:12%;animation-delay:0s"></i><i style="left:22%;top:70%;animation-delay:1.2s"></i><i style="left:35%;top:28%;animation-delay:2.1s"></i><i style="left:52%;top:82%;animation-delay:0.6s"></i><i style="left:63%;top:18%;animation-delay:1.8s"></i><i style="left:78%;top:58%;animation-delay:2.6s"></i><i style="left:90%;top:30%;animation-delay:0.9s"></i><i style="left:14%;top:44%;animation-delay:3.1s"></i><i style="left:46%;top:50%;animation-delay:1.5s"></i><i style="left:70%;top:90%;animation-delay:2.2s"></i><i style="left:95%;top:75%;animation-delay:0.3s"></i><i style="left:30%;top:6%;animation-delay:2.8s"></i><span class="route r1"></span><span class="route r2"></span></div>
+<div class="pv-overlay" data-close-card></div>
+<div class="pv-modal" role="dialog" aria-modal="true" aria-labelledby="pvTitle">
+<div class="pv-head"><span class="ico" id="pvIco"></span><div><h2 id="pvTitle"></h2><small id="pvSub"></small></div></div>
+<p id="pvDesc"></p>
+<div class="pv-chips" id="pvChips"></div>
+<div class="pv-btns"><a class="btn pri" id="pvGo" href="#">Abrir sección</a><button class="btn" type="button" data-close-card>Cerrar</button></div>
+</div>
+<div class="wrap">
+<div class="page"><div class="pagehead"><img src="img/icono-drontec.png" alt=""><div><small>Drontec · Servicio técnico de drones</small><b>Análisis Estructurado</b></div></div><article><h1>Análisis Estructurado</h1>
+<p>Esta parte aplica el paradigma del análisis estructurado al sistema web para la gestión del servicio técnico de Drontec. Se desarrolla primero el modelo ambiental, que define la frontera del sistema y su relación con el entorno, y a continuación el modelo de comportamiento (diagramas de flujo de datos), el modelo de datos, con su diccionario, y el modelo de estados.</p>
+<h2 id="modelo-ambiental">Modelo ambiental</h2>
+<h3 id="declaracion-de-proposito">Declaración de propósito</h3>
+<p>El sistema registra y da seguimiento a cada equipo que ingresa al servicio técnico de Drontec, desde la solicitud de cotización y el recojo hasta su entrega. Controla la asignación de técnicos, las cotizaciones, los repuestos y los pagos, para que cualquier persona del taller conozca el estado de cada trabajo.</p>
+<p>No incluye ventas, alquiler de equipos, servicios de ingeniería, facturación con el SIN ni integración con WhatsApp.</p>
+<h3 id="diagrama-de-contexto">Diagrama de contexto</h3>
+<p class="lead">El diagrama de contexto representa todo el sistema como un único proceso y muestra con qué entidades externas se comunica y qué datos intercambia con cada una.</p>
+<figure><a href="img/diagrama_contexto.png"><img alt="Diagrama de contexto del sistema de servicio técnico de Drontec" src="img/diagrama_contexto.png"/></a><figcaption>Figura 1. Diagrama de contexto del sistema web para la gestión de servicio técnico de Drontec</figcaption></figure>
+<details class="more"><summary><span class="o">Ver tabla completa</span><span class="c">Ocultar</span></summary><div class="more-body"><p>Cada flecha es un flujo de datos y su punta indica el sentido: hacia el sistema es una entrada y hacia la entidad es una salida. Para que el diagrama se lea con claridad, algunos flujos se presentan agrupados (por ejemplo, “Pagos” reúne el pago del envío, el anticipo y el saldo) y el ingreso con credenciales, con el acceso según el rol, no se dibuja porque aplica a las cuatro entidades del taller. La tabla 1 detalla cada flujo, y el diagrama se presenta en la página siguiente (figura 1).</p><p class="cap">Tabla 1. Flujos de datos del diagrama de contexto, por entidad externa</p><div class="tw"><table>
+<thead>
+<tr class="header">
+<th><strong>Entidad externa</strong></th>
+<th><strong>Entradas al sistema</strong></th>
+<th><strong>Salidas del sistema</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cliente</td>
+<td><p>Solicitud de cotización preliminar</p>
+<p>Respuesta a la cotización preliminar</p>
+<p>Pago de envío (efectivo o QR)</p>
+<p>Datos del cliente, equipo y falla</p>
+<p>Respuesta a la cotización final</p>
+<p>Pago de anticipo o saldo (efectivo o QR)</p>
+<p>Consulta de estado</p></td>
+<td><p>Cotización preliminar</p>
+<p>Comprobante de recepción</p>
+<p>Cotización final</p>
+<p>Estado del equipo</p>
+<p>Comprobante de pago</p>
+<p>Ticket de entrega</p></td>
+</tr>
+<tr class="even">
+<td>Técnico</td>
+<td><p>Diagnóstico y repuestos requeridos</p>
+<p>Datos de la cotización final</p>
+<p>Servicios con precio establecido</p>
+<p>Trabajos, pruebas y cambio de estado</p>
+<p>Repuestos usados</p>
+<p>Consulta de historial (ida)</p>
+<p>Credenciales de acceso (ida)</p></td>
+<td><p>Órdenes asignadas</p>
+<p>Disponibilidad de repuestos</p>
+<p>Historial del equipo (vuelta)</p>
+<p>Acceso según rol (vuelta)</p></td>
+</tr>
+<tr class="odd">
+<td>Jefe de servicio técnico</td>
+<td><p>Asignación de técnico</p>
+<p>Programación de recojo</p>
+<p>Cancelación de orden</p>
+<p>Solicitud de reportes</p>
+<p>Consulta de historial (ida)</p>
+<p>Credenciales de acceso (ida)</p></td>
+<td><p>Órdenes por estado y carga de trabajo</p>
+<p>Reportes de órdenes, repuestos y pagos</p>
+<p>Solicitudes de recojo pendientes</p>
+<p>Historial de órdenes y pagos (vuelta)</p>
+<p>Acceso según rol (vuelta)</p></td>
+</tr>
+<tr class="even">
+<td>Encargado de inventario</td>
+<td><p>Entrada de repuestos (código, descripción, cantidad y ubicación)</p>
+<p>Credenciales de acceso (ida)</p></td>
+<td><p>Alerta de reposición</p>
+<p>Reporte de existencias y movimientos</p>
+<p>Acceso según rol (vuelta)</p></td>
+</tr>
+<tr class="odd">
+<td>Administrador del sistema</td>
+<td><p>Alta de usuarios, roles y permisos</p>
+<p>Credenciales de acceso (ida)</p></td>
+<td><p>Confirmación y listado de usuarios</p>
+<p>Acceso según rol (vuelta)</p></td>
+</tr>
+</tbody>
+</table></div></div></details>
+<h3 id="lista-de-acontecimientos">Lista de acontecimientos</h3>
+<p class="lead">Un acontecimiento es algo que ocurre fuera del sistema y al que este debe responder. Se incluye además un acontecimiento temporal (el 12), que el propio sistema detecta con el paso del tiempo o al alcanzar una condición.</p>
+<details class="more"><summary><span class="o">Ver tabla completa</span><span class="c">Ocultar</span></summary><div class="more-body"><p>Los acontecimientos van ordenados según el recorrido del equipo.</p><p class="cap">Tabla 2. Lista de acontecimientos</p><div class="tw"><table>
+<thead>
+<tr class="header">
+<th><strong>N.º</strong></th>
+<th><strong>Acontecimiento</strong></th>
+<th><strong>Entidad</strong></th>
+<th><strong>Respuesta del sistema</strong></th>
+<th><strong>Tipo</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Una persona (de la ciudad o de otro departamento) pide una cotización preliminar enviando fotos y una descripción de la falla.</td>
+<td>Cliente</td>
+<td>Registra la solicitud (contacto, equipo y falla), genera la cotización preliminar como precio estimado no vinculante y se la entrega.</td>
+<td>Externo</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>El cliente responde a la cotización preliminar y, si acepta, pide el envío del equipo.</td>
+<td>Cliente</td>
+<td>Registra la respuesta. Si acepta, registra la solicitud de recojo, el costo de envío y su pago (efectivo o QR), y emite el comprobante de envío.</td>
+<td>Externo</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>El jefe programa el recojo del equipo en la dirección del cliente.</td>
+<td>Jefe de servicio técnico</td>
+<td>Registra fecha, responsable y estado “en recojo”, y mantiene la lista de recojos pendientes.</td>
+<td>Externo</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>El cliente lleva el equipo al taller, o el equipo recogido llega al taller.</td>
+<td>Cliente</td>
+<td>Registra cliente, equipo, accesorios, falla y forma de ingreso (en persona o por recojo). Genera la orden con su código y emite el comprobante de recepción.</td>
+<td>Externo</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>El jefe decide qué técnico se encarga de una orden.</td>
+<td>Jefe de servicio técnico</td>
+<td>Registra la asignación (y las reasignaciones, si las hay) y muestra la orden al técnico.</td>
+<td>Externo</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>El técnico revisa el equipo y determina la falla.</td>
+<td>Técnico</td>
+<td>Registra el diagnóstico y los repuestos necesarios, y actualiza el estado.</td>
+<td>Externo</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>El servicio tiene un precio establecido (por ejemplo, una limpieza).</td>
+<td>Técnico</td>
+<td>Registra el servicio con su precio, sin exigir cotización.</td>
+<td>Externo</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>La reparación necesita repuestos o trabajos adicionales.</td>
+<td>Técnico</td>
+<td>Genera la cotización final ligada a la orden (confirma o ajusta la preliminar, si la hubo), la entrega al cliente y deja la orden pendiente de aprobación.</td>
+<td>Externo</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>El cliente responde a la cotización final (aprueba, rechaza o aún no responde).</td>
+<td>Cliente</td>
+<td>Registra la respuesta y actualiza el estado de la orden.</td>
+<td>Externo</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>El técnico necesita un repuesto.</td>
+<td>Técnico</td>
+<td>Muestra la disponibilidad. Si hay, registra su uso y lo descuenta; si no, deja la orden pendiente de repuesto.</td>
+<td>Externo</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>Llega o se incorpora un repuesto.</td>
+<td>Encargado de inventario</td>
+<td>Registra la entrada (código, descripción, cantidad y ubicación) y actualiza las existencias.</td>
+<td>Externo</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>Un repuesto llega a su nivel mínimo (el mínimo se define después).</td>
+<td>Encargado de inventario (destinatario)</td>
+<td>Emite la alerta de reposición. Es un acontecimiento temporal: lo detecta el propio sistema al comparar existencias con el mínimo.</td>
+<td>Temporal</td>
+</tr>
+<tr class="odd">
+<td>13</td>
+<td>El técnico repara y prueba el equipo.</td>
+<td>Técnico</td>
+<td>Registra los trabajos, las pruebas y el cambio de estado hasta dejarlo listo para entrega.</td>
+<td>Externo</td>
+</tr>
+<tr class="even">
+<td>14</td>
+<td>El cliente consulta cómo va su equipo.</td>
+<td>Cliente</td>
+<td>Muestra el estado actual de la orden.</td>
+<td>Externo</td>
+</tr>
+<tr class="odd">
+<td>15</td>
+<td>El cliente paga un anticipo o el saldo.</td>
+<td>Cliente</td>
+<td>Registra total, anticipo, saldo, fecha y método (efectivo o QR) y emite el comprobante de pago.</td>
+<td>Externo</td>
+</tr>
+<tr class="even">
+<td>16</td>
+<td>El cliente recoge su equipo.</td>
+<td>Cliente</td>
+<td>Registra la entrega (fecha, quién recibió y accesorios devueltos), cierra la orden y emite el ticket de entrega.</td>
+<td>Externo</td>
+</tr>
+<tr class="odd">
+<td>17</td>
+<td>Se cancela una orden.</td>
+<td>Jefe de servicio técnico</td>
+<td>Registra la cancelación, su fecha y el cambio de estado.</td>
+<td>Externo</td>
+</tr>
+<tr class="even">
+<td>18</td>
+<td>Se necesita ver el avance y la carga de cada técnico.</td>
+<td>Jefe de servicio técnico</td>
+<td>Muestra las órdenes por estado y por técnico.</td>
+<td>Externo</td>
+</tr>
+<tr class="odd">
+<td>19</td>
+<td>Se consulta el historial de un cliente o de un equipo (por ejemplo, un cliente frecuente que vuelve).</td>
+<td>Jefe de servicio técnico / Técnico</td>
+<td>Muestra sus órdenes y pagos anteriores.</td>
+<td>Externo</td>
+</tr>
+<tr class="even">
+<td>20</td>
+<td>Se necesita un reporte por día, semana, mes o año (por ejemplo, qué modelos se reparan más).</td>
+<td>Jefe de servicio técnico</td>
+<td>Genera el reporte básico de órdenes, repuestos o pagos.</td>
+<td>Externo</td>
+</tr>
+<tr class="odd">
+<td>21</td>
+<td>Se incorpora una persona al taller o cambian sus permisos.</td>
+<td>Administrador del sistema</td>
+<td>Registra la cuenta, el rol y los permisos, y confirma el alta.</td>
+<td>Externo</td>
+</tr>
+<tr class="even">
+<td>22</td>
+<td>Una persona del taller intenta ingresar al sistema.</td>
+<td>Técnico, jefe, encargado o administrador</td>
+<td>Valida sus credenciales y le muestra solo lo que su rol permite.</td>
+<td>Externo</td>
+</tr>
+</tbody>
+</table></div></div></details>
+<h3 id="supuestos-y-puntos-por-confirmar-con-drontec">Supuestos y puntos por confirmar con Drontec</h3>
+<p class="lead">Para completar el modelo se adoptaron los siguientes supuestos, que deben validarse con la empresa:</p>
+<details class="more"><summary><span class="o">Ver detalle</span><span class="c">Ocultar</span></summary><div class="more-body"><ul>
+<li><p>La cotización preliminar es un precio estimado y no vinculante; el precio definitivo se fija con la cotización final tras el diagnóstico.</p></li>
+<li><p>El envío del equipo lo coordina el jefe de servicio técnico, y el cliente paga el costo de envío una vez que acepta la cotización preliminar.</p></li>
+<li><p>La devolución del equipo a un cliente de otro departamento (envío de retorno) queda por definir con Drontec; por ahora la entrega se registra como recojo en el taller.</p></li>
+<li><p>El cliente consulta el estado de su equipo con el código de su orden, que figura en el comprobante de recepción.</p></li>
+<li><p>Los pagos se registran en efectivo o por QR; no hay integración con el Servicio de Impuestos Nacionales (SIN) ni con WhatsApp.</p></li>
+<li><p>El nivel mínimo de existencias de cada repuesto se definirá más adelante.</p></li>
+</ul></div></details>
+<h2 id="modelo-de-comportamiento">Modelo de comportamiento</h2>
+<h3 id="diagrama-de-flujo-de-datos-de-nivel-0">Diagrama de flujo de datos de nivel 0</h3>
+<p class="lead">El diagrama de nivel 0 descompone el proceso único del diagrama de contexto en los siete procesos principales del sistema, y muestra los almacenes de datos que utilizan.</p>
+<figure><a href="img/dfd_nivel_0.png"><img alt="Diagrama de flujo de datos de nivel 0 del sistema de servicio técnico de Drontec" src="img/dfd_nivel_0.png"/></a><figcaption>Figura 2. Diagrama de flujo de datos de nivel 0 del sistema web de servicio técnico de Drontec</figcaption></figure>
+<details class="more"><summary><span class="o">Ver tablas completas</span><span class="c">Ocultar</span></summary><div class="more-body"><p>Los flujos entre las entidades externas y el sistema son los mismos del diagrama de contexto, de modo que ambos diagramas están balanceados; solo se reparten entre los procesos que los reciben o los emiten. Dos flujos del contexto se dividen según el proceso: “Cotización: solicitud y respuesta” aparece como “Solicitud de cotización” (proceso 1.0) y “Respuesta de cotización” (proceso 2.0), y “Cotización preliminar y final” aparece como “Cotización preliminar” (1.0) y “Cotización final” (2.0). Cuando una entidad envía o recibe varios datos por el mismo camino, se agrupan en una sola flecha separados por comas. Los almacenes D4 (Órdenes de servicio) y D8 (Historial) aparecen dos veces para no cruzar líneas, pero cada uno es un único almacén; en los almacenes, la flecha indica si el proceso lo lee, lo escribe o ambas cosas.</p><p class="cap">Tabla 3. Procesos del diagrama de flujo de datos de nivel 0</p><div class="tw"><table>
+<thead>
+<tr class="header">
+<th><strong>N.º</strong></th>
+<th><strong>Proceso</strong></th>
+<th><strong>Descripción</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.0</td>
+<td>Recepción y cotización preliminar</td>
+<td>Registra al cliente, el equipo y la falla; genera la orden con su código, gestiona el recojo cuando corresponde y emite el comprobante de recepción y la cotización preliminar.</td>
+</tr>
+<tr class="even">
+<td>2.0</td>
+<td>Diagnóstico y cotización final</td>
+<td>Recibe el diagnóstico y los repuestos requeridos, fija la cotización final y registra la aprobación o el rechazo del cliente.</td>
+</tr>
+<tr class="odd">
+<td>3.0</td>
+<td>Reparación y pruebas</td>
+<td>Entrega las órdenes asignadas al técnico, registra el trabajo, las pruebas y los cambios de estado, y atiende las consultas de estado y de historial del equipo.</td>
+</tr>
+<tr class="even">
+<td>4.0</td>
+<td>Control de repuestos</td>
+<td>Registra las entradas de repuestos y los repuestos usados, informa su disponibilidad y emite la alerta de reposición y el reporte de existencias y movimientos.</td>
+</tr>
+<tr class="odd">
+<td>5.0</td>
+<td>Cobro y entrega</td>
+<td>Registra los pagos (envío, anticipo y saldo), emite el comprobante de pago y el ticket de entrega, y cierra la orden.</td>
+</tr>
+<tr class="even">
+<td>6.0</td>
+<td>Supervisión y reportes</td>
+<td>Permite al jefe de servicio técnico asignar técnico y recojo, cancelar órdenes y obtener reportes, historial, carga de trabajo y recojos pendientes.</td>
+</tr>
+<tr class="odd">
+<td>7.0</td>
+<td>Administración de usuarios</td>
+<td>Registra usuarios, roles y permisos, y controla el acceso al sistema según el rol.</td>
+</tr>
+</tbody>
+</table></div><p class="cap">Tabla 4. Almacenes de datos</p><div class="tw"><table>
+<thead>
+<tr class="header">
+<th><strong>Id</strong></th>
+<th><strong>Almacén</strong></th>
+<th><strong>Contenido</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>D1</td>
+<td>Usuarios y roles</td>
+<td>Usuarios del sistema, roles, permisos y credenciales.</td>
+</tr>
+<tr class="even">
+<td>D2</td>
+<td>Clientes</td>
+<td>Datos de los clientes (nombre, contacto, procedencia).</td>
+</tr>
+<tr class="odd">
+<td>D3</td>
+<td>Equipos</td>
+<td>Equipos recibidos: tipo, marca, modelo, accesorios y falla declarada.</td>
+</tr>
+<tr class="even">
+<td>D4</td>
+<td>Órdenes de servicio</td>
+<td>Órdenes con su código, estado, técnico asignado, recojo y entrega.</td>
+</tr>
+<tr class="odd">
+<td>D5</td>
+<td>Cotizaciones</td>
+<td>Cotizaciones preliminares y finales, con su aprobación o rechazo.</td>
+</tr>
+<tr class="even">
+<td>D6</td>
+<td>Pagos</td>
+<td>Envío, anticipo y saldo, con sus comprobantes y tickets.</td>
+</tr>
+<tr class="odd">
+<td>D7</td>
+<td>Repuestos</td>
+<td>Existencias de repuestos, ubicación y movimientos.</td>
+</tr>
+<tr class="even">
+<td>D8</td>
+<td>Historial</td>
+<td>Historial de reparaciones, pruebas y repuestos usados por equipo.</td>
+</tr>
+</tbody>
+</table></div></div></details>
+<h3 id="diagrama-de-flujo-de-datos-de-nivel-1-proceso-1-0">Diagrama de flujo de datos de nivel 1: proceso 1.0</h3>
+<p class="lead">El proceso 1.0 “Recepción y cotización preliminar” se descompone en cinco subprocesos que siguen el orden en que se atiende al cliente.</p>
+<figure><a href="img/dfd_nivel_1_proceso_1.png"><img alt="Diagrama de flujo de datos de nivel 1 del proceso 1.0 Recepción y cotización preliminar" src="img/dfd_nivel_1_proceso_1.png"/></a><figcaption>Figura 3. Diagrama de flujo de datos de nivel 1: explosión del proceso 1.0 Recepción y cotización preliminar</figcaption></figure>
+<details class="more"><summary><span class="o">Ver tabla completa</span><span class="c">Ocultar</span></summary><div class="more-body"><p>El diagrama está balanceado con el nivel 0: el cliente envía y recibe los mismos flujos que llegan y salen del proceso 1.0 (datos del cliente, equipo y falla, forma de ingreso, solicitud de cotización, comprobante de recepción y cotización preliminar; en este nivel los datos de ingreso y de equipo se muestran por separado para identificar el subproceso que los recibe), y los almacenes D2, D3, D4 y D5 son los mismos del nivel 0. Los flujos entre subprocesos (cliente identificado, equipo registrado, datos de ingreso y orden generada) son internos y solo aparecen en este nivel.</p><p class="cap">Tabla 5. Subprocesos del proceso 1.0</p><div class="tw"><table>
+<thead>
+<tr class="header">
+<th><strong>N.º</strong></th>
+<th><strong>Subproceso</strong></th>
+<th><strong>Descripción</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.1</td>
+<td>Registrar cliente</td>
+<td>Recibe los datos del cliente; si ya existe en D2 lo reutiliza, y si no, lo registra.</td>
+</tr>
+<tr class="even">
+<td>1.2</td>
+<td>Registrar equipo y falla</td>
+<td>Registra el equipo (tipo, marca, modelo, accesorios) y la falla declarada, y lo guarda en D3.</td>
+</tr>
+<tr class="odd">
+<td>1.3</td>
+<td>Registrar forma de ingreso</td>
+<td>Registra si el equipo llega al taller o si se solicita recojo a domicilio.</td>
+</tr>
+<tr class="even">
+<td>1.4</td>
+<td>Generar orden y comprobante</td>
+<td>Reúne los datos del cliente, del equipo y del ingreso, genera la orden con su código, la guarda en D4 y emite el comprobante de recepción.</td>
+</tr>
+<tr class="odd">
+<td>1.5</td>
+<td>Elaborar cotización preliminar</td>
+<td>Con los datos de la orden, atiende la solicitud de cotización del cliente, guarda la cotización en D5 y se la entrega.</td>
+</tr>
+</tbody>
+</table></div></div></details>
+<h3 id="diagrama-de-flujo-de-datos-de-nivel-2-proceso-1-4">Diagrama de flujo de datos de nivel 2: proceso 1.4</h3>
+<p class="lead">El subproceso 1.4 “Generar orden y comprobante” se descompone en tres procesos.</p>
+<figure><a href="img/dfd_nivel_2_proceso_1_4.png"><img alt="Diagrama de flujo de datos de nivel 2 del proceso 1.4 Generar orden y comprobante" src="img/dfd_nivel_2_proceso_1_4.png"/></a><figcaption>Figura 4. Diagrama de flujo de datos de nivel 2: explosión del proceso 1.4 Generar orden y comprobante</figcaption></figure>
+<details class="more"><summary><span class="o">Ver tabla completa</span><span class="c">Ocultar</span></summary><div class="more-body"><p>El diagrama está balanceado con el nivel 1: recibe “datos de ingreso” del proceso 1.3 y “datos del cliente” y “datos del equipo” de los almacenes D2 y D3; entrega “orden generada” al proceso 1.5, guarda la orden en D4 y envía el “comprobante de recepción” al cliente. Los flujos “orden con código” y “orden registrada” son internos de este nivel.</p><p class="cap">Tabla 6. Procesos del subproceso 1.4</p><div class="tw"><table>
+<thead>
+<tr class="header">
+<th><strong>N.º</strong></th>
+<th><strong>Proceso</strong></th>
+<th><strong>Descripción</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.4.1</td>
+<td>Generar código de orden</td>
+<td>Reúne los datos de ingreso, del cliente (D2) y del equipo (D3) y asigna a la orden su código único.</td>
+</tr>
+<tr class="even">
+<td>1.4.2</td>
+<td>Registrar orden</td>
+<td>Guarda la orden con su código en D4 y la deja disponible para la cotización preliminar (proceso 1.5).</td>
+</tr>
+<tr class="odd">
+<td>1.4.3</td>
+<td>Emitir comprobante de recepción</td>
+<td>Con la orden registrada, emite el comprobante de recepción que se entrega al cliente.</td>
+</tr>
+</tbody>
+</table></div></div></details>
+<h2 id="diagrama-entidad-relacion">Diagrama entidad-relación</h2>
+<p class="lead">El diagrama entidad-relación (DER) representa los datos que guardan los almacenes del DFD (D1 a D8).</p>
+<figure><a href="img/der.png"><img alt="Diagrama entidad-relación del sistema de servicio técnico de Drontec" src="img/der.png"/></a><figcaption>Figura 5. Diagrama entidad-relación del sistema web de servicio técnico de Drontec</figcaption></figure>
+<details class="more"><summary><span class="o">Ver tablas completas</span><span class="c">Ocultar</span></summary><div class="more-body"><p>Siguiendo el estilo visto en clase, cada entidad se dibuja como un rectángulo con su nombre y cada relación como un rombo con el verbo que la nombra; los atributos de cada entidad, con su tipo y su descripción, se detallan en el diccionario de datos de la sección 4 (Tabla 9). La cardinalidad se escribe junto a cada rombo y se lee de la entidad de la izquierda (o de arriba) hacia la de la derecha (o de abajo): por ejemplo, “1:N” en “posee” significa que un cliente posee varios equipos, y “N:1” en “tiene” (cotización – orden) significa que varias cotizaciones pertenecen a una orden. Los usuarios del sistema (D1) corresponden a USUARIO; los clientes (D2) a CLIENTE; los equipos (D3) a EQUIPO; las órdenes (D4) a ORDEN_SERVICIO; las cotizaciones (D5) a COTIZACION; los pagos (D6) a PAGO; los repuestos y proveedores (D7) a REPUESTO, ORDEN_REPUESTO, MOVIMIENTO_REPUESTO y PROVEEDOR; y el historial (D8) a HISTORIAL. El catálogo de servicios (SERVICIO) y los recojos (RECOJO) se guardan junto con las órdenes (D4), y el detalle de cada cotización (DETALLE_COTIZACION) junto con las cotizaciones (D5).</p><p class="cap">Tabla 7. Entidades del DER</p><div class="tw"><table>
+<thead>
+<tr class="header">
+<th><strong>Entidad</strong></th>
+<th><strong>Descripción</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>USUARIO</td>
+<td>Personal que usa el sistema (jefe de servicio técnico, técnico, encargado de inventario, administrador), con su rol y estado.</td>
+</tr>
+<tr class="even">
+<td>CLIENTE</td>
+<td>Persona que entrega un equipo para su reparación.</td>
+</tr>
+<tr class="odd">
+<td>EQUIPO</td>
+<td>Equipo recibido de un cliente: tipo, marca, modelo y accesorios.</td>
+</tr>
+<tr class="even">
+<td>SERVICIO</td>
+<td>Catálogo de servicios con precio establecido (por ejemplo, la limpieza), que no requieren cotización.</td>
+</tr>
+<tr class="odd">
+<td>ORDEN_SERVICIO</td>
+<td>Orden de reparación con su código, la falla declarada, la forma de ingreso (taller o recojo), el estado, el técnico asignado, el diagnóstico, los trabajos y pruebas, y los datos de la entrega.</td>
+</tr>
+<tr class="even">
+<td>RECOJO</td>
+<td>Recojo del equipo en la dirección del cliente, con su fecha, responsable, estado y costo de envío. Se registra antes de la orden y se enlaza a ella cuando el equipo llega al taller.</td>
+</tr>
+<tr class="odd">
+<td>COTIZACION</td>
+<td>Cotización preliminar o final de una orden, con su monto total y su estado (aprobada, rechazada o pendiente).</td>
+</tr>
+<tr class="even">
+<td>DETALLE_COTIZACION</td>
+<td>Ítems de una cotización: repuestos, mano de obra o trabajos adicionales, con su cantidad y precio.</td>
+</tr>
+<tr class="odd">
+<td>PAGO</td>
+<td>Pago de una orden: envío, anticipo o saldo.</td>
+</tr>
+<tr class="even">
+<td>HISTORIAL</td>
+<td>Registro de los cambios de estado y de las acciones realizadas sobre una orden.</td>
+</tr>
+<tr class="odd">
+<td>REPUESTO</td>
+<td>Repuesto del inventario, con su existencia, existencia mínima, ubicación y precio.</td>
+</tr>
+<tr class="even">
+<td>ORDEN_REPUESTO</td>
+<td>Repuestos usados en cada orden y su cantidad; resuelve la relación de muchos a muchos entre órdenes y repuestos.</td>
+</tr>
+<tr class="odd">
+<td>MOVIMIENTO_REPUESTO</td>
+<td>Entradas y salidas de cada repuesto del inventario; las entradas indican el proveedor.</td>
+</tr>
+<tr class="even">
+<td>PROVEEDOR</td>
+<td>Proveedor que suministra repuestos al taller.</td>
+</tr>
+</tbody>
+</table></div><p class="cap">Tabla 8. Relaciones del DER</p><div class="tw"><table>
+<thead>
+<tr class="header">
+<th><strong>Entidades</strong></th>
+<th><strong>Relación</strong></th>
+<th><strong>Cardinalidad</strong></th>
+<th><strong>Significado</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>CLIENTE – EQUIPO</td>
+<td>posee</td>
+<td>1 : N</td>
+<td>Un cliente puede entregar varios equipos; cada equipo pertenece a un cliente.</td>
+</tr>
+<tr class="even">
+<td>USUARIO – ORDEN_SERVICIO</td>
+<td>atiende</td>
+<td>1 : N</td>
+<td>Un técnico atiende varias órdenes; cada orden tiene un técnico asignado.</td>
+</tr>
+<tr class="odd">
+<td>SERVICIO – ORDEN_SERVICIO</td>
+<td>se aplica en</td>
+<td>1 : N</td>
+<td>Un servicio con precio establecido puede aplicarse en varias órdenes; una orden puede tener uno.</td>
+</tr>
+<tr class="even">
+<td>EQUIPO – ORDEN_SERVICIO</td>
+<td>ingresa como</td>
+<td>1 : N</td>
+<td>Un equipo puede ingresar varias veces (varias órdenes); cada orden corresponde a un equipo.</td>
+</tr>
+<tr class="odd">
+<td>ORDEN_SERVICIO – PAGO</td>
+<td>recibe</td>
+<td>1 : N</td>
+<td>Una orden puede tener varios pagos (envío, anticipo y saldo).</td>
+</tr>
+<tr class="even">
+<td>ORDEN_SERVICIO – HISTORIAL</td>
+<td>registra</td>
+<td>1 : N</td>
+<td>Cada cambio de estado de una orden queda registrado en el historial.</td>
+</tr>
+<tr class="odd">
+<td>ORDEN_SERVICIO – COTIZACION</td>
+<td>tiene</td>
+<td>1 : N</td>
+<td>Una orden puede tener una cotización preliminar y una final.</td>
+</tr>
+<tr class="even">
+<td>ORDEN_SERVICIO – ORDEN_REPUESTO</td>
+<td>usa</td>
+<td>1 : N</td>
+<td>Una orden puede usar varios repuestos.</td>
+</tr>
+<tr class="odd">
+<td>ORDEN_SERVICIO – RECOJO</td>
+<td>requiere</td>
+<td>1 : N</td>
+<td>Una orden que llega por recojo tiene su recojo programado (y reprogramado si hace falta).</td>
+</tr>
+<tr class="even">
+<td>COTIZACION – DETALLE_COTIZACION</td>
+<td>detalla</td>
+<td>1 : N</td>
+<td>Una cotización se compone de varios ítems.</td>
+</tr>
+<tr class="odd">
+<td>REPUESTO – DETALLE_COTIZACION</td>
+<td>se cotiza en</td>
+<td>1 : N</td>
+<td>Un repuesto puede aparecer en varios ítems de cotización.</td>
+</tr>
+<tr class="even">
+<td>REPUESTO – ORDEN_REPUESTO</td>
+<td>se usa en</td>
+<td>1 : N</td>
+<td>Un repuesto puede usarse en varias órdenes.</td>
+</tr>
+<tr class="odd">
+<td>REPUESTO – MOVIMIENTO_REPUESTO</td>
+<td>tiene</td>
+<td>1 : N</td>
+<td>Un repuesto tiene varios movimientos de entrada y salida.</td>
+</tr>
+<tr class="even">
+<td>PROVEEDOR – MOVIMIENTO_REPUESTO</td>
+<td>suministra</td>
+<td>1 : N</td>
+<td>Un proveedor suministra repuestos en varias entradas.</td>
+</tr>
+</tbody>
+</table></div></div></details>
+<h2 id="diccionario-de-datos">Diccionario de datos</h2>
+<p class="lead">El diccionario de datos describe cada entidad del diagrama entidad-relación: sus atributos, el tipo de dato de cada uno y qué representa. Siguiendo el formato visto en clase, se indica la llave primaria con (PK) y la llave foránea con (FK).</p>
+<details class="more"><summary><span class="o">Ver tabla completa</span><span class="c">Ocultar</span></summary><div class="more-body"><p>Los montos están en bolivianos.</p><p class="cap">Tabla 9. Diccionario de datos (PK: llave primaria; FK: llave foránea)</p><div class="tw"><table>
+<thead>
+<tr class="header">
+<th><strong>Entidad</strong></th>
+<th><strong>Atributo</strong></th>
+<th><strong>Tipo</strong></th>
+<th><strong>Descripción</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>USUARIO</td>
+<td>id_usuario (PK)</td>
+<td>varchar(10)</td>
+<td>Código del usuario del sistema.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>nombre</td>
+<td>varchar(60)</td>
+<td>Nombre completo de la persona.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>usuario</td>
+<td>varchar(30)</td>
+<td>Nombre con el que ingresa al sistema.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>contraseña</td>
+<td>varchar(100)</td>
+<td>Contraseña, guardada cifrada.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>rol</td>
+<td>varchar(25)</td>
+<td>Jefe de servicio técnico, técnico, encargado de inventario o administrador.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>estado</td>
+<td>varchar(10)</td>
+<td>Activo o inactivo.</td>
+</tr>
+<tr class="odd">
+<td>CLIENTE</td>
+<td>id_cliente (PK)</td>
+<td>varchar(10)</td>
+<td>Código del cliente.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>nombre</td>
+<td>varchar(60)</td>
+<td>Nombre completo del cliente.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>telefono</td>
+<td>varchar(15)</td>
+<td>Teléfono de contacto.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>correo</td>
+<td>varchar(60)</td>
+<td>Correo electrónico (opcional).</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>procedencia</td>
+<td>varchar(40)</td>
+<td>Ciudad o departamento de origen del cliente.</td>
+</tr>
+<tr class="even">
+<td>EQUIPO</td>
+<td>id_equipo (PK)</td>
+<td>varchar(10)</td>
+<td>Código del equipo.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>id_cliente (FK)</td>
+<td>varchar(10)</td>
+<td>Cliente dueño del equipo.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>tipo</td>
+<td>varchar(30)</td>
+<td>Tipo de equipo (dron, control remoto, batería, etc.).</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>marca</td>
+<td>varchar(30)</td>
+<td>Marca del equipo.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>modelo</td>
+<td>varchar(30)</td>
+<td>Modelo del equipo.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>accesorios</td>
+<td>varchar(200)</td>
+<td>Accesorios que se entregan junto con el equipo.</td>
+</tr>
+<tr class="even">
+<td>SERVICIO</td>
+<td>id_servicio (PK)</td>
+<td>varchar(10)</td>
+<td>Código del servicio.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>nombre</td>
+<td>varchar(60)</td>
+<td>Nombre del servicio (por ejemplo, limpieza).</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>descripcion</td>
+<td>varchar(200)</td>
+<td>Qué incluye el servicio.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>precio</td>
+<td>decimal(10,2)</td>
+<td>Precio establecido, en bolivianos.</td>
+</tr>
+<tr class="even">
+<td>ORDEN_SERVICIO</td>
+<td>id_orden (PK)</td>
+<td>varchar(10)</td>
+<td>Identificador interno de la orden.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>codigo</td>
+<td>varchar(15)</td>
+<td>Código único que figura en el comprobante de recepción.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>id_equipo (FK)</td>
+<td>varchar(10)</td>
+<td>Equipo que ingresó.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>id_tecnico (FK)</td>
+<td>varchar(10)</td>
+<td>Usuario técnico asignado.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>id_servicio (FK)</td>
+<td>varchar(10)</td>
+<td>Servicio con precio establecido, si corresponde (opcional).</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>falla_declarada</td>
+<td>varchar(300)</td>
+<td>Falla que indica el cliente.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>forma_ingreso</td>
+<td>varchar(10)</td>
+<td>En taller o por recojo.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>estado</td>
+<td>varchar(30)</td>
+<td>Estado actual de la orden (ver el diagrama de transición de estados).</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>diagnostico</td>
+<td>varchar(500)</td>
+<td>Falla determinada por el técnico.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>trabajos_realizados</td>
+<td>varchar(500)</td>
+<td>Trabajos hechos durante la reparación.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>pruebas</td>
+<td>varchar(300)</td>
+<td>Pruebas realizadas antes de la entrega.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>fecha_ingreso</td>
+<td>date</td>
+<td>Fecha en que el equipo llegó al taller.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>fecha_entrega</td>
+<td>date</td>
+<td>Fecha en que el cliente recogió el equipo.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>recibido_por</td>
+<td>varchar(60)</td>
+<td>Persona que recibió el equipo en la entrega.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>accesorios_devueltos</td>
+<td>varchar(200)</td>
+<td>Accesorios devueltos al cliente.</td>
+</tr>
+<tr class="odd">
+<td>RECOJO</td>
+<td>id_recojo (PK)</td>
+<td>varchar(10)</td>
+<td>Código del recojo.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>id_orden (FK)</td>
+<td>varchar(10)</td>
+<td>Orden a la que se enlaza cuando el equipo llega al taller.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>direccion</td>
+<td>varchar(150)</td>
+<td>Dirección donde se recoge el equipo.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>fecha_programada</td>
+<td>date</td>
+<td>Fecha programada del recojo.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>responsable</td>
+<td>varchar(60)</td>
+<td>Persona encargada del recojo.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>estado</td>
+<td>varchar(15)</td>
+<td>Pendiente, en recojo o completado.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>costo_envio</td>
+<td>decimal(10,2)</td>
+<td>Costo del envío, en bolivianos.</td>
+</tr>
+<tr class="even">
+<td>COTIZACION</td>
+<td>id_cotizacion (PK)</td>
+<td>varchar(10)</td>
+<td>Código de la cotización.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>id_orden (FK)</td>
+<td>varchar(10)</td>
+<td>Orden cotizada.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>tipo</td>
+<td>varchar(12)</td>
+<td>Preliminar o final.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>monto_total</td>
+<td>decimal(10,2)</td>
+<td>Monto total cotizado, en bolivianos.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>estado</td>
+<td>varchar(12)</td>
+<td>Pendiente, aprobada o rechazada.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>fecha</td>
+<td>date</td>
+<td>Fecha de la cotización.</td>
+</tr>
+<tr class="even">
+<td>DETALLE_COTIZACION</td>
+<td>id_detalle (PK)</td>
+<td>varchar(10)</td>
+<td>Código del ítem.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>id_cotizacion (FK)</td>
+<td>varchar(10)</td>
+<td>Cotización a la que pertenece.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>id_repuesto (FK)</td>
+<td>varchar(10)</td>
+<td>Repuesto cotizado, si el ítem es un repuesto (opcional).</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>descripcion</td>
+<td>varchar(150)</td>
+<td>Descripción del ítem (repuesto, mano de obra, trabajo adicional).</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>cantidad</td>
+<td>int</td>
+<td>Cantidad cotizada.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>precio_unitario</td>
+<td>decimal(10,2)</td>
+<td>Precio de una unidad, en bolivianos.</td>
+</tr>
+<tr class="even">
+<td>PAGO</td>
+<td>id_pago (PK)</td>
+<td>varchar(10)</td>
+<td>Código del pago.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>id_orden (FK)</td>
+<td>varchar(10)</td>
+<td>Orden que se paga.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>tipo</td>
+<td>varchar(10)</td>
+<td>Envío, anticipo o saldo.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>monto</td>
+<td>decimal(10,2)</td>
+<td>Monto pagado, en bolivianos.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>metodo</td>
+<td>varchar(10)</td>
+<td>Efectivo o QR.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>fecha</td>
+<td>date</td>
+<td>Fecha del pago.</td>
+</tr>
+<tr class="even">
+<td>HISTORIAL</td>
+<td>id_historial (PK)</td>
+<td>varchar(10)</td>
+<td>Código del registro.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>id_orden (FK)</td>
+<td>varchar(10)</td>
+<td>Orden a la que corresponde.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>fecha</td>
+<td>date</td>
+<td>Fecha del cambio.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>estado</td>
+<td>varchar(30)</td>
+<td>Estado al que pasó la orden.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>descripcion</td>
+<td>varchar(200)</td>
+<td>Acción realizada sobre la orden.</td>
+</tr>
+<tr class="odd">
+<td>REPUESTO</td>
+<td>id_repuesto (PK)</td>
+<td>varchar(10)</td>
+<td>Código del repuesto.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>nombre</td>
+<td>varchar(60)</td>
+<td>Nombre del repuesto.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>stock</td>
+<td>int</td>
+<td>Unidades disponibles.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>stock_minimo</td>
+<td>int</td>
+<td>Existencia mínima antes de emitir la alerta de reposición.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>ubicacion</td>
+<td>varchar(40)</td>
+<td>Lugar donde se guarda.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>precio</td>
+<td>decimal(10,2)</td>
+<td>Precio de una unidad, en bolivianos.</td>
+</tr>
+<tr class="odd">
+<td>ORDEN_REPUESTO</td>
+<td>id_orden (PK, FK)</td>
+<td>varchar(10)</td>
+<td>Orden que usa el repuesto.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>id_repuesto (PK, FK)</td>
+<td>varchar(10)</td>
+<td>Repuesto usado.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>cantidad</td>
+<td>int</td>
+<td>Unidades usadas en la orden.</td>
+</tr>
+<tr class="even">
+<td>MOVIMIENTO_REPUESTO</td>
+<td>id_movimiento (PK)</td>
+<td>varchar(10)</td>
+<td>Código del movimiento.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>id_repuesto (FK)</td>
+<td>varchar(10)</td>
+<td>Repuesto que se mueve.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>id_proveedor (FK)</td>
+<td>varchar(10)</td>
+<td>Proveedor, solo en las entradas (opcional).</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>tipo</td>
+<td>varchar(10)</td>
+<td>Entrada o salida.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>cantidad</td>
+<td>int</td>
+<td>Unidades del movimiento.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>fecha</td>
+<td>date</td>
+<td>Fecha del movimiento.</td>
+</tr>
+<tr class="even">
+<td>PROVEEDOR</td>
+<td>id_proveedor (PK)</td>
+<td>varchar(10)</td>
+<td>Código del proveedor.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>nombre</td>
+<td>varchar(60)</td>
+<td>Nombre o razón social.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>telefono</td>
+<td>varchar(15)</td>
+<td>Teléfono de contacto.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>correo</td>
+<td>varchar(60)</td>
+<td>Correo electrónico.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>direccion</td>
+<td>varchar(100)</td>
+<td>Dirección del proveedor.</td>
+</tr>
+</tbody>
+</table></div></div></details>
+<h2 id="diagrama-de-transicion-de-estados">Diagrama de transición de estados</h2>
+<p class="lead">El diagrama de transición de estados (DTE) representa las situaciones por las que pasa un objeto durante su ciclo de vida en el sistema.</p>
+<figure><a href="img/dte_orden_de_servicio.png"><img alt="Diagrama de transición de estados de la orden de servicio de Drontec" src="img/dte_orden_de_servicio.png"/></a><figcaption>Figura 6. Diagrama de transición de estados de la orden de servicio</figcaption></figure>
+<details class="more"><summary><span class="o">Ver tabla completa</span><span class="c">Ocultar</span></summary><div class="more-body"><p>En este proyecto el objeto es la orden de servicio, desde que el equipo se recibe hasta que se entrega o se cancela. Siguiendo el estilo visto en clase, cada estado se dibuja como un rectángulo de esquinas redondeadas, el círculo negro de arriba es el inicio y el de abajo es el fin. Cada flecha es una transición y lleva dos textos separados por una línea: arriba, el acontecimiento que la provoca y, abajo, la acción con la que responde el sistema.</p><p class="cap">Tabla 10. Estados de la orden de servicio</p><div class="tw"><table>
+<thead>
+<tr class="header">
+<th><strong>Estado</strong></th>
+<th><strong>Significado</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>RECIBIDO</td>
+<td>El equipo ya está en el taller y la orden fue generada con su código y su comprobante de recepción. Es el estado inicial.</td>
+</tr>
+<tr class="even">
+<td>ASIGNADO</td>
+<td>El jefe de servicio técnico asignó un técnico a la orden.</td>
+</tr>
+<tr class="odd">
+<td>EN DIAGNÓSTICO</td>
+<td>El técnico revisa el equipo y determina la falla y los repuestos necesarios.</td>
+</tr>
+<tr class="even">
+<td>PENDIENTE DE APROBACIÓN</td>
+<td>La cotización final fue entregada al cliente y se espera su respuesta.</td>
+</tr>
+<tr class="odd">
+<td>EN REPARACIÓN</td>
+<td>El cliente aprobó la cotización; el técnico repara y prueba el equipo.</td>
+</tr>
+<tr class="even">
+<td>PENDIENTE DE REPUESTO</td>
+<td>Falta un repuesto; la reparación queda detenida hasta que llegue.</td>
+</tr>
+<tr class="odd">
+<td>LISTO PARA ENTREGA</td>
+<td>El equipo está reparado y probado, y espera que el cliente lo recoja.</td>
+</tr>
+<tr class="even">
+<td>ENTREGADO</td>
+<td>El cliente recogió su equipo y la orden quedó cerrada. Es un estado final.</td>
+</tr>
+<tr class="odd">
+<td>CANCELADA</td>
+<td>La orden fue cancelada o el cliente rechazó la cotización final, y el equipo se devuelve sin reparar. Es un estado final.</td>
+</tr>
+</tbody>
+</table></div><p>Para no recargar el diagrama se omiten dos casos que ya figuran en la lista de acontecimientos. Cuando el servicio tiene un precio establecido (acontecimiento 7), la orden pasa de EN DIAGNÓSTICO directamente a EN REPARACIÓN, sin cotización final. Y el jefe de servicio técnico puede cancelar una orden en cualquier momento antes de la entrega (acontecimiento 17), con lo que pasa a CANCELADA. La consulta de estado por parte del cliente (acontecimiento 14) no cambia el estado de la orden.</p></div></details></article></div>
+<footer class="foot">Proyecto de Análisis y Diseño de Sistemas, INF-241. Universidad Mayor de San Andrés, Carrera de Informática. La Paz, Bolivia, octubre de 2026.</footer>
+</div>
+<script src="assets/site.js?v=4"></script>
+</body>
+</html>
