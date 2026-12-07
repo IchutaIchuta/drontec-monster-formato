@@ -64,16 +64,17 @@
     hero.addEventListener('mouseleave', function () { scn.style.setProperty('--px', 0); scn.style.setProperty('--py', 0); });
   }
 
-  /* Video: si la página trae data-youtube con un enlace, se incrusta el reproductor. */
-  var box = document.querySelector('[data-youtube]');
-  if (box) {
+  /* Videos: cada caja con data-youtube="enlace" incrusta su reproductor y activa su botón "Abrir en YouTube". */
+  document.querySelectorAll('[data-youtube]').forEach(function (box) {
     var url = (box.getAttribute('data-youtube') || '').trim();
-    var m = url.match(/(?:youtu\.be\/|v=|embed\/)([A-Za-z0-9_-]{11})/);
-    if (m) {
-      box.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + m[1] +
-        '" title="Video de presentación de Drontec" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>';
-    }
-  }
+    var m = url.match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([A-Za-z0-9_-]{11})/);
+    if (!m) return;
+    box.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + m[1] +
+      '?rel=0" title="Video del proyecto Drontec" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>';
+    var key = box.getAttribute('data-video');
+    var btn = key && document.querySelector('[data-yt-link="' + key + '"]');
+    if (btn) { btn.href = 'https://youtu.be/' + m[1]; btn.hidden = false; }
+  });
 })();
 
 /* Resaltar el cuadro de la sección a la que se llega y poner en negrilla su enlace del menú */
