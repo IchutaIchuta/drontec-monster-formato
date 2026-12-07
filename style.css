@@ -266,3 +266,10 @@ background:linear-gradient(90deg,transparent,var(--acc2),transparent);filter:dro
 
 /* Subniveles dentro de "Niveles de DFD" */
 article h4{font:600 15px/1.35 system-ui,sans-serif;margin:1.1em 0 .3em;color:var(--acc);scroll-margin-top:76px}
+
+/* Submenús desplegables dentro de un grupo (Modelo ambiental / Modelo de comportamiento) */
+.menu .sub details.grp>summary{font-weight:600;font-size:13.5px;padding:7px 10px;gap:8px;color:var(--side-ink)}
+.menu .sub details.grp>summary .chev{width:14px;height:14px}
+.menu .sub details.grp[open]>summary{color:var(--acc)}
+.menu .sub2{margin:2px 0 6px 8px;padding-left:10px;border-left:1px dashed var(--line)}
+.menu .sub2 a{font-size:13px;padding:6px 10px}
