@@ -273,3 +273,7 @@ article h4{font:600 15px/1.35 system-ui,sans-serif;margin:1.1em 0 .3em;color:var
 .menu .sub details.grp[open]>summary{color:var(--acc)}
 .menu .sub2{margin:2px 0 6px 8px;padding-left:10px;border-left:1px dashed var(--line)}
 .menu .sub2 a{font-size:13px;padding:6px 10px}
+.menu .sub details.grp>summary .mi{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:7px;color:#fff;flex:none}
+.menu .sub details.grp>summary .mi svg{width:15px;height:15px}
+.mi-amb{background:linear-gradient(135deg,#10b981,#0891b2)}
+.mi-comp{background:linear-gradient(135deg,#f43f5e,#f97316)}
