@@ -25,17 +25,15 @@
 <a class="brand" href="index.html"><img src="img/logo-drontec.png" alt="Drontec"><b>Servicio técnico de drones</b><small>Sistema web de gestión · INF-241</small></a>
 <nav class="menu" aria-label="Secciones del sitio">
 <a href="index.html"><span class="ico c-home"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><span>Inicio</span></a>
-<details open class="cur"><summary data-title="Marco Teórico" data-sub="Fundamentos del proyecto" data-desc="Introducción, antecedentes, planteamiento y formulación del problema, propósito del estudio, método, justificación, alcances y planificación del sistema web de servicio técnico de Drontec." data-chips="10 secciones|2 figuras" data-href="parte-1.html" data-ico="c-marco"><span class="ico c-marco"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z"/><path d="M4 17a3 3 0 0 1 3-3h12"/></svg></span><span>Marco Teórico</span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary><div class="sub">
+<details open class="cur"><summary data-title="Marco Teórico" data-sub="Fundamentos del proyecto" data-desc="Introducción, antecedentes, objetivos, planteamiento, árbol y formulación del problema, propósito del estudio y metodología del sistema web de servicio técnico de Drontec." data-chips="8 secciones|1 figura" data-href="parte-1.html" data-ico="c-marco"><span class="ico c-marco"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z"/><path d="M4 17a3 3 0 0 1 3-3h12"/></svg></span><span>Marco Teórico</span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary><div class="sub">
 <a href="parte-1.html#introduccion">Introducción</a>
 <a href="parte-1.html#antecedentes">Antecedentes</a>
+<a href="parte-1.html#objetivos">Objetivos</a>
 <a href="parte-1.html#planteamiento-del-problema">Planteamiento del problema</a>
 <a href="parte-1.html#arbol-de-problemas">Árbol de problemas</a>
 <a href="parte-1.html#formulacion-del-problema">Formulación del problema</a>
 <a href="parte-1.html#proposito-del-estudio">Propósito del estudio</a>
-<a href="parte-1.html#metodo-medios-e-instrumentos-de-investigacion">Método e instrumentos</a>
-<a href="parte-1.html#justificacion">Justificación</a>
-<a href="parte-1.html#alcances-y-delimitaciones">Alcances y delimitaciones</a>
-<a href="parte-1.html#planificacion-de-actividades">Planificación</a>
+<a href="parte-1.html#metodologia">Metodología</a>
 </div></details>
 <details><summary data-title="Análisis Estructurado" data-sub="Modelos del sistema" data-desc="Modelo ambiental (contexto y lista de acontecimientos), diagramas de flujo de datos, diagrama entidad-relación, diccionario de datos y diagrama de transición de estados." data-chips="5 secciones|6 figuras" data-href="parte-2.html" data-ico="c-estr"><span class="ico c-estr"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><span>Análisis Estructurado</span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary><div class="sub">
 <a href="parte-2.html#modelo-ambiental">Modelo ambiental</a>
@@ -79,6 +77,14 @@
 <h2 id="antecedentes">Antecedentes</h2>
 <p>Drontec Bolivia (Drones y Tecnología S.R.L.) es una empresa ubicada en La Paz que distribuye productos de la marca DJI. Sus actividades incluyen la venta de drones, accesorios y repuestos, el alquiler de equipos, el servicio técnico y trabajos de ingeniería como fotogrametría, topografía e inspecciones.</p>
 <p>En el servicio técnico, la recepción de los equipos se registra en formularios físicos con una copia para la empresa y el original para el cliente. Los repuestos se guardan en cajas dentro de un mueble, sin un inventario digital. El seguimiento de cada equipo se hace sobre todo por consultas telefónicas o por WhatsApp. La descripción de este proceso proviene de la experiencia directa de un integrante del equipo que trabajó en la empresa.</p>
+<h2 id="objetivos">Objetivos</h2>
+<ol>
+<li>Describir el proceso actual de recepción, diagnóstico, cotización, reparación y entrega de equipos en el servicio técnico de Drontec.</li>
+<li>Identificar los problemas del proceso actual y establecer los requisitos funcionales y no funcionales del sistema.</li>
+<li>Elaborar el modelo del sistema aplicando el análisis y diseño estructurado: modelo ambiental, diagramas de flujo de datos y modelo de datos.</li>
+<li>Elaborar el modelo del sistema aplicando el análisis y diseño orientado a objetos con UML: casos de uso, diagrama de clases y diagramas de interacción.</li>
+<li>Diseñar el registro de clientes, equipos y órdenes de servicio, la asignación de técnicos, el inventario de repuestos con sus entradas y salidas, las cotizaciones con su aprobación, los pagos internos (efectivo o QR, con anticipos y saldos) y las consultas y reportes.</li>
+</ol>
 <h2 id="planteamiento-del-problema">Planteamiento del problema</h2>
 <p>En el servicio técnico de Drontec, el cliente lleva su equipo al taller, donde se registran sus datos y los accesorios que deja en un formulario físico con copia. El jefe de servicio técnico asigna el caso a un técnico, que diagnostica la falla. Si el servicio tiene un precio establecido, como la limpieza, se cobra directamente; si la reparación requiere repuestos o trabajos adicionales, se prepara una cotización en una hoja de cálculo que se envía al cliente para su aprobación. Luego el técnico busca los repuestos en cajas guardadas en un mueble, repara y prueba el equipo, y el cliente paga y recoge su equipo.</p>
 <p>Como la información está en papel y en la memoria del personal, se presentan las siguientes dificultades: demora para encontrar físicamente un repuesto y para saber si está disponible; retrasos cuando se descubre que un repuesto no está y debe conseguirse; un seguimiento poco directo del estado de cada equipo, que obliga a responder las consultas del cliente por teléfono o WhatsApp revisando el trabajo en el taller; y un historial de órdenes y pagos disperso en documentos físicos y archivos separados, difícil de consultar en un solo lugar.</p>
@@ -88,17 +94,8 @@
 <h2 id="formulacion-del-problema">Formulación del problema</h2>
 <p>¿Cómo puede Drontec centralizar y organizar la gestión de su servicio técnico, desde la recepción del equipo hasta su entrega, para reducir la dispersión de la información, mejorar el seguimiento de cada equipo y controlar la disponibilidad de sus repuestos?</p>
 <h2 id="proposito-del-estudio">Propósito del estudio</h2>
-<h3 id="objetivo-general">Objetivo general</h3>
 <p>Analizar y diseñar un sistema web para la gestión del servicio técnico de Drontec, desde la recepción del equipo hasta su reparación y entrega, que incluya el seguimiento de las órdenes de servicio, la asignación de técnicos, el control de repuestos y el registro interno de pagos.</p>
-<h3 id="objetivos-especificos">Objetivos específicos</h3>
-<ol>
-<li>Describir el proceso actual de recepción, diagnóstico, cotización, reparación y entrega de equipos en el servicio técnico de Drontec.</li>
-<li>Identificar los problemas del proceso actual y establecer los requisitos funcionales y no funcionales del sistema.</li>
-<li>Elaborar el modelo del sistema aplicando el análisis y diseño estructurado: modelo ambiental, diagramas de flujo de datos y modelo de datos.</li>
-<li>Elaborar el modelo del sistema aplicando el análisis y diseño orientado a objetos con UML: casos de uso, diagrama de clases y diagramas de interacción.</li>
-<li>Diseñar el registro de clientes, equipos y órdenes de servicio, la asignación de técnicos, el inventario de repuestos con sus entradas y salidas, las cotizaciones con su aprobación, los pagos internos (efectivo o QR, con anticipos y saldos) y las consultas y reportes.</li>
-</ol>
-<h2 id="metodo-medios-e-instrumentos-de-investigacion">Método, medios e instrumentos de investigación</h2>
+<h2 id="metodologia">Metodología</h2>
 <h3 id="tipo-de-estudio">Tipo de estudio</h3>
 <p>Se realiza un estudio descriptivo y aplicado. Es descriptivo porque se documenta cómo funciona hoy el servicio técnico de Drontec, y es aplicado porque con esa información se propone el análisis y diseño de un sistema para resolver los problemas identificados.</p>
 <h3 id="tecnicas-e-instrumentos">Técnicas e instrumentos</h3>
@@ -110,32 +107,7 @@
 </ul>
 <h3 id="metodologia-de-desarrollo">Metodología de desarrollo</h3>
 <p>El trabajo se desarrolla de forma iterativa e incremental: cada parte se publica en el sitio del proyecto conforme se completa y se corrige con las observaciones recibidas. El análisis sigue los dos paradigmas indicados por la materia: el estructurado (modelo ambiental, modelo de comportamiento y modelo de datos) y el orientado a objetos con UML.</p>
-<h2 id="justificacion">Justificación</h2>
-<p><strong>Justificación operativa.</strong> Un sistema que centralice las órdenes, los diagnósticos, las cotizaciones y los pagos permitiría conocer en cualquier momento el estado de cada equipo y consultar el historial de un cliente o de un equipo, sin depender de papeles ni de la memoria del personal. Un inventario digital de repuestos permitiría saber qué hay disponible y detectar a tiempo los que faltan.</p>
-<p><strong>Justificación técnica.</strong> El sistema se diseña por módulos, con el servicio técnico como primer módulo, de modo que Drontec pueda sumar más adelante otras áreas, como ventas o alquiler, sin rehacer lo anterior.</p>
-<p><strong>Justificación académica.</strong> El trabajo permite aplicar sobre un caso real los modelos del análisis estructurado y del análisis orientado a objetos vistos en la materia.</p>
-<h2 id="alcances-y-delimitaciones">Alcances y delimitaciones</h2>
-<h3 id="alcance">Alcance</h3>
-<p>El trabajo cubre el análisis y diseño del proceso de servicio técnico de Drontec y de las funciones que lo apoyan directamente: recepción y registro de equipos, asignación de técnicos, diagnóstico, cotización y aprobación, control de repuestos del servicio técnico, pagos internos, entrega, y consultas y reportes.</p>
-<h3 id="delimitaciones">Delimitaciones</h3>
-<ul>
-<li>No incluye la gestión de ventas, alquileres ni de los servicios de ingeniería de Drontec.</li>
-<li>No incluye facturación fiscal ni conexión con el Servicio de Impuestos Nacionales; el sistema registra pagos internos.</li>
-<li>No incluye la integración con WhatsApp; el personal comunica el estado de la orden por los canales que ya utiliza.</li>
-<li>El proceso descrito se basa en la experiencia de un integrante del equipo y puede haber cambiado; los precios y el procedimiento de compra de repuestos están por confirmar.</li>
-</ul>
-<h2 id="planificacion-de-actividades">Planificación de actividades</h2>
-<p>La planificación se organiza por fases hasta la entrega final del 8 de diciembre de 2026, e incluye la publicación del sitio, la entrega impresa y la defensa. Las fechas son una propuesta que el equipo ajustará durante el trabajo.</p>
-<table>
-<tr><th>Fase</th><th>Actividades</th><th>Fechas (propuesta)</th></tr>
-<tr><td>1. Sitio y Parte I</td><td>Crear el sitio, publicar portada y Generalidades y marco teórico</td><td>26 al 29 de octubre</td></tr>
-<tr><td>2. Parte II</td><td>Análisis y diseño estructurado: modelo ambiental, diagramas de flujo de datos, modelo de datos</td><td>30 de octubre al 15 de noviembre</td></tr>
-<tr><td>3. Parte III</td><td>Análisis y diseño orientado a objetos con UML</td><td>9 al 29 de noviembre</td></tr>
-<tr><td>4. Integración</td><td>Revisión del trabajo completo y publicación final en el sitio</td><td>23 de noviembre al 2 de diciembre</td></tr>
-<tr><td>5. Cierre</td><td>Entrega impresa y preparación de la defensa</td><td>30 de noviembre al 7 de diciembre</td></tr>
-</table>
-<p class="cap">Tabla 1. Fases del trabajo y fechas propuestas. Elaboración propia.</p>
-<figure><img alt="Diagrama de Gantt de la planificación" src="img/gantt_planificacion.png"/><figcaption>Figura 2. Diagrama de Gantt de la planificación. Elaboración propia.</figcaption></figure></article></div>
+</article></div>
 <footer class="foot">Proyecto de Análisis y Diseño de Sistemas, INF-241. Universidad Mayor de San Andrés, Carrera de Informática. La Paz, Bolivia, octubre de 2026.</footer>
 </div>
 <script src="assets/site.js?v=4"></script>
