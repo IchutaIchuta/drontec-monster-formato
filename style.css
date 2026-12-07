@@ -287,3 +287,19 @@ article h4{font:600 15px/1.35 system-ui,sans-serif;margin:1.1em 0 .3em;color:var
 .doc>article.blk.hit h2,.doc>article.blk.hit h3{color:var(--acc)}
 /* Enlace del menú de la sección actual: en negrilla */
 .menu .sub a.on{font-weight:700;color:var(--acc);background:var(--side-on);box-shadow:inset 3px 0 0 var(--acc)}
+
+/* Diccionario de datos: una tabla por entidad, en recuadros */
+.dd-grid{columns:2 340px;column-gap:16px;margin-top:14px}
+.dd-card{break-inside:avoid;margin:0 0 16px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg2);box-shadow:var(--shadow)}
+.dd-card table{width:100%;margin:0;border-collapse:collapse;table-layout:fixed;font:12.5px/1.35 system-ui,sans-serif}
+.dd-card th:nth-child(1),.dd-card td:nth-child(1){width:35%}
+.dd-card th:nth-child(2),.dd-card td:nth-child(2){width:25%}
+.dd-card td{overflow-wrap:anywhere}
+.dd-card caption{caption-side:top;padding:9px 10px;font:700 13.5px/1.2 system-ui,sans-serif;letter-spacing:.04em;color:#fff;background:linear-gradient(95deg,var(--acc),var(--acc2));text-align:center}
+.dd-card th{font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.03em;background:color-mix(in srgb,var(--acc) 12%,var(--card));text-align:center}
+.dd-card th,.dd-card td{border:0;border-top:1px solid var(--line);padding:6px 8px;vertical-align:top}
+.dd-card td:nth-child(2){color:var(--mut);white-space:nowrap;overflow-wrap:normal}
+.dd-card tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--card) 60%,transparent)}
+.k{display:inline-block;margin-left:3px;padding:0 5px;border-radius:5px;font:700 10px/1.6 system-ui,sans-serif;vertical-align:middle}
+.k-pk{background:#f59e0b;color:#1a1300}
+.k-fk{background:color-mix(in srgb,var(--acc2) 25%,transparent);color:var(--acc2)}
