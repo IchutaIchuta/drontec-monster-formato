@@ -75,3 +75,25 @@
     }
   }
 })();
+
+/* Resaltar el cuadro de la sección a la que se llega y poner en negrilla su enlace del menú */
+(function () {
+  function mark() {
+    var id = decodeURIComponent((location.hash || '').slice(1));
+    document.querySelectorAll('.doc>article.blk.hit').forEach(function (b) { b.classList.remove('hit'); });
+    document.querySelectorAll('.menu .sub a.on').forEach(function (a) { a.classList.remove('on'); });
+    if (!id) return;
+    var el = document.getElementById(id); if (!el) return;
+    var blk = el.closest('.doc>article.blk'); if (blk) blk.classList.add('hit');
+    var page = location.pathname.split('/').pop() || 'index.html';
+    document.querySelectorAll('.menu .sub a').forEach(function (a) {
+      if (a.getAttribute('href') === page + '#' + id) {
+        a.classList.add('on');
+        var g = a.closest('details'); while (g) { g.open = true; g = g.parentElement && g.parentElement.closest('details'); }
+      }
+    });
+  }
+  window.addEventListener('hashchange', mark);
+  document.addEventListener('click', function (ev) { if (ev.target.closest('.menu .sub a')) setTimeout(mark, 30); });
+  mark();
+})();
