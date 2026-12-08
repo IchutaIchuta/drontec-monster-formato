@@ -325,3 +325,10 @@ article h4{font:600 15px/1.35 system-ui,sans-serif;margin:1.1em 0 .3em;color:var
 .cgrid .cval{margin:4px 0 0;font-weight:600;color:var(--acc);overflow-wrap:anywhere}
 .cgrid .cval.pend{color:var(--mut);font-style:italic;font-weight:500}
 .cgrid .ccard h3,.cgrid .ccard p{text-align:center}
+/* Videos alojados en el propio sitio */
+.videobox video{position:absolute;inset:0;width:100%;height:100%;background:#000}
+.videobox .vfallback{display:none}
+.videobox.novid video{display:none}
+.videobox.novid .vfallback{display:flex}
+.videobox .vload{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--mut);font-weight:600;background:var(--bg2)}
+.videobox.ready .vload,.videobox.novid .vload{display:none}
