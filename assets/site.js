@@ -98,3 +98,21 @@
   document.addEventListener('click', function (ev) { if (ev.target.closest('.menu .sub a')) setTimeout(mark, 30); });
   mark();
 })();
+
+/* Videos del sitio: vienen en partes de 3,5 MB (límite de subida) y aquí se vuelven a unir */
+document.querySelectorAll('.videobox video[data-parts]').forEach(function (v) {
+  var box = v.closest('.videobox'), name = v.getAttribute('data-name'), n = +v.getAttribute('data-parts');
+  var pct = box.querySelector('.vload b'), loaded = 0, parts = new Array(n);
+  function fail() { box.classList.add('novid'); }
+  function part(i) {
+    var url = 'videos/' + name + '.part' + (i < 10 ? '0' : '') + i;
+    return fetch(url).then(function (r) { if (!r.ok) throw new Error(url); return r.arrayBuffer(); })
+      .then(function (b) { parts[i] = b; loaded++; if (pct) pct.textContent = Math.round(loaded * 100 / n) + '%'; });
+  }
+  var jobs = []; for (var i = 0; i < n; i++) jobs.push(part(i));
+  Promise.all(jobs).then(function () {
+    var url = URL.createObjectURL(new Blob(parts, { type: 'video/mp4' }));
+    v.src = url; box.classList.add('ready');
+    var dl = document.querySelector('[data-dl="' + name + '"]'); if (dl) { dl.href = url; dl.hidden = false; }
+  }).catch(fail);
+});
